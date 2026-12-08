@@ -1,6 +1,6 @@
 # Authorship & Code Provenance
 
-This file documents the origin and validation status of code in this repository. It is part of the **AUTHORSHIP protocol** — a lightweight framework for transparent disclosure of AI-assisted development and human review coverage.
+This file documents the origin and validation status of code in this repository. It is part of the **[AUTHORSHIP protocol](https://github.com/MuriloHMoreira/generative_based_repo_template/tree/main)** — a lightweight framework for transparent disclosure of AI-assisted development and human review coverage.
 
 **Protocol version:** 1.1
 
