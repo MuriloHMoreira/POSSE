@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for contributing! This project uses the **AUTHORSHIP protocol** to track the origin and review status of every file. Please follow the steps below when adding or modifying code.
+Thank you for contributing! This project uses the **[AUTHORSHIP protocol](https://github.com/MuriloHMoreira/generative_based_repo_template/tree/main)** to track the origin and review status of every file. Please follow the steps below when adding or modifying code.
 
 ---
 
