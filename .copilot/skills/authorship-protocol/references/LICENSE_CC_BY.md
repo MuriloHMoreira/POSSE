@@ -1,6 +1,6 @@
 Creative Commons Attribution 4.0 International License (CC BY 4.0)
 
-Copyright (c) 2026 Murilo Boratto
+Copyright (c) 2026 Murilo Henrique Moreira
 
 This work is licensed under the Creative Commons Attribution 4.0 International License.
 

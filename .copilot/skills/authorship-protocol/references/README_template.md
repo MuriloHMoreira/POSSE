@@ -2,7 +2,7 @@
 
 > One-line description of what this project does.
 
-![Authorship](https://img.shields.io/badge/authorship-AI.S0-lightgrey?style=flat-square)
+![Authorship](https://img.shields.io/badge/authorship-AI.R0-lightgrey?style=flat-square)
 
 Brief description of the project. Replace this with your own.
 
@@ -13,14 +13,22 @@ Brief description of the project. Replace this with your own.
 This project uses AI assistance in its development. Code origin and review status
 are tracked per file using the [AUTHORSHIP protocol](./AUTHORSHIP.md).
 
-Folder tags reflect the worst-case status of files inside them.
+Folder tags reflect the lowest level status of files inside them.
 
 ```
-project/                    
-├── src/         [AI.S0]   
-│   └── main.py  [AI.S0]   
-├── AUTHORSHIP.md           
-└── README.md               
+project/                              
+├── .github/                          
+│   ├── workflows/                    
+│   │   └── authorship-reminder.yml  
+│   ├── copilot-instructions.md      
+│   └── PULL_REQUEST_TEMPLATE.md     
+├── src/              [AI.R0]         
+│   ├── cli.py        [AI.R0]  
+│   ├── utils.py      [HU.R3]  
+│   └── main.py       [AI.R2]         
+├── AUTHORSHIP.md                     
+├── CONTRIBUTING.md                   
+└── README.md                         
 ```
 
 See [AUTHORSHIP.md](./AUTHORSHIP.md) for tag definitions and validation criteria.
@@ -49,5 +57,7 @@ The code in this repository is released under the [MIT License](./LICENSE).
 
 ---
 
-> **Note for repos using this template:** replace the MIT license text in `LICENSE`
-> with your own. Keep the CC BY 4.0 notice above if you retain the AUTHORSHIP protocol.
+> **Note for repos created from this template:** the MIT license in `LICENSE`
+> covers this template. Replace it with your project's own license (or update
+> the copyright holder and year). If you keep the AUTHORSHIP protocol, keep the
+> CC BY 4.0 notice above. It is required attribution for that document.

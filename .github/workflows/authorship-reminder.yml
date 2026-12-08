@@ -55,7 +55,7 @@ jobs:
               changedFiles.trim(),
               '```',
               '',
-              'Not sure what tag to use? Default to `[AI.S0]` — honest staging beats a wrong label.',
+              'Not sure what tag to use? Default to `[AI.R0]` — honest staging beats a wrong label.',
               'See [AUTHORSHIP.md](../blob/${{ github.event.pull_request.head.ref }}/AUTHORSHIP.md) for tag definitions.',
               '',
               '_This is a reminder, not a blocker. You can dismiss it if tags are already up to date._',

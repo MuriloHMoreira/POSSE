@@ -15,4 +15,4 @@ Before merging, confirm:
 - [ ] The README badge reflects the current worst-case tag across the repo
 
 > See [AUTHORSHIP.md](../AUTHORSHIP.md) for tag definitions and validation criteria.
-> Not sure what tag to use? Default to `[AI.S0]` — honest staging beats a wrong label.
+> Not sure what tag to use? Default to `[AI.R0]` — honest staging beats a wrong label.

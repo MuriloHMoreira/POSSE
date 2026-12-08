@@ -12,12 +12,12 @@ Reference guide for adding authorship disclosure to your README.md.
 | `[AI+]` | AI-generated, human-edited |
 | `[HU]` | Human-written |
 | `[HU+]` | Human-written, later AI-refactored or edited |
-| `[S0]` | Not reviewed |
+| `[R0]` | Not reviewed |
 | `[R1]` | Read by human |
 | `[R2]` | Functionally tested |
 | `[R3]` | Reviewed, tested, documented |
 
-Combined as `[ORIGIN.LEVEL]` — e.g. `[AI+.R2]`, `[HU.R3]`, `[AI.S0]`, `[HU+.R1]`.
+Combined as `[ORIGIN.LEVEL]` — e.g. `[AI+.R2]`, `[HU.R3]`, `[AI.R0]`, `[HU+.R1]`.
 
 ---
 
@@ -34,7 +34,7 @@ Color follows the validation level of the least-reviewed file in the repo.
 
 | Validation Level | Shields.io color |
 |------------------|-----------------|
-| `S0` | `lightgrey` |
+| `R0` | `lightgrey` |
 | `R1` | `yellow` |
 | `R2` | `blue` |
 | `R3` | `brightgreen` |
@@ -42,7 +42,7 @@ Color follows the validation level of the least-reviewed file in the repo.
 ### Badge examples
 
 ```markdown
-![Authorship](https://img.shields.io/badge/authorship-AI.S0-lightgrey?style=flat-square)
+![Authorship](https://img.shields.io/badge/authorship-AI.R0-lightgrey?style=flat-square)
 ![Authorship](https://img.shields.io/badge/authorship-AI%2B.R1-yellow?style=flat-square)
 ![Authorship](https://img.shields.io/badge/authorship-AI%2B.R2-blue?style=flat-square)
 ![Authorship](https://img.shields.io/badge/authorship-HU.R3-brightgreen?style=flat-square)
@@ -71,7 +71,7 @@ Folder tags reflect the worst-case status of files inside them.
 project/                          
 ├── src/               [AI+.R2]  
 │   ├── main.py        [AI+.R2]  
-│   ├── utils.py       [AI.S0]   
+│   ├── utils.py       [AI.R0]   
 │   └── config.py      [HU.R3]   
 ├── tests/             [AI+.R1]  
 │   └── test_main.py   [AI+.R1]  
