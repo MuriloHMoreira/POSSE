@@ -17,7 +17,7 @@ combined as `[ORIGIN.LEVEL]`.
 | `[AI+]` | AI-generated, human-edited |
 | `[HU]` | Human-written |
 | `[HU+]` | Human-written, later AI-refactored or edited |
-| `[R0]` | Not reviewed (staging) |
+| `[R0]` | Not reviewed (raw) |
 | `[R1]` | Read by human |
 | `[R2]` | Functionally tested |
 | `[R3]` | Reviewed, tested, documented |

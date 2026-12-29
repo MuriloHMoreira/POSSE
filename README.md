@@ -12,7 +12,7 @@ Brief description of the project. Replace this with your own.
 
 This repository follows the **[POSSE protocol](https://github.com/MuriloHMoreira/POSSE)** (*Provenance and Ownership of Software with Synthetic Elements*). In Portuguese, "tomar posse" means "to take possession": code _becomes yours_ when you understand it, test it, and answer for it. The name is inspired by Dr. André Guelli's catchphrase, **"Toma posse!"** ("Take possession!").
 
-Taking possession does not erase provenance: the origin tag stays, and only the validation level changes.
+Taking possession does not erase provenance: code that started with AI stays tagged as such, whatever its validation level.
 
 This project uses AI assistance in its development. Code origin and review status
 are tracked per file using the [POSSE protocol](./POSSE.md).
