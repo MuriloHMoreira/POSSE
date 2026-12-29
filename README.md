@@ -2,7 +2,7 @@
 
 > One-line description of what this project does.
 
-![POSSE](https://img.shields.io/badge/POSSE-AI+.R3-lightgrey?style=flat-square)
+![POSSE](https://img.shields.io/badge/POSSE-AI.R0-lightgrey?style=flat-square)
 
 Brief description of the project. Replace this with your own.
 
