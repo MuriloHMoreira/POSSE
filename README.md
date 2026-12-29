@@ -55,7 +55,7 @@ checklist, an automatic reminder, and instructions for Copilot.
 ```bash
 git clone https://github.com/MuriloHMoreira/POSSE.git
 mkdir -p ~/.copilot/skills
-cp -r POSSE/.copilot/skills/posse-protocol ~/.copilot/skills/
+cp -r POSSE/.github/skills/posse-protocol ~/.copilot/skills/
 ```
 
 Then ask: *"Apply the POSSE protocol to this repository."*
