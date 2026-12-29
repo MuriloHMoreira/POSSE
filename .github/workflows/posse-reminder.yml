@@ -24,7 +24,7 @@ jobs:
           CHANGED=$(git diff --name-only "$BASE" "$HEAD")
 
           # Check if any source files changed (exclude docs and POSSE files)
-          SOURCE_CHANGED=$(echo "$CHANGED" | grep -vE '^(POSSE\.md|README\.md|CONTRIBUTING\.md|LICENSE|\.github/|\.copilot/)' || true)
+          SOURCE_CHANGED=$(echo "$CHANGED" | grep -vE '^(POSSE\.md|README\.md|CONTRIBUTING\.md|LICENSE|\.github/)' || true)
 
           # Check if POSSE tracking files were also updated
           POSSE_UPDATED=$(echo "$CHANGED" | grep -E '^(POSSE\.md|README\.md)' || true)
