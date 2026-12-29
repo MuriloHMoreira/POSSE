@@ -17,7 +17,7 @@ Taking possession does not erase provenance: code that started with AI stays tag
 This project uses AI assistance in its development. Code origin and review status
 are tracked per file using the [POSSE protocol](./POSSE.md).
 
-Folder tags reflect the lowest level status of files inside them.
+Folder tags reflect the lowest level status of files inside them. For instance:
 
 ```
 project/                              
@@ -41,15 +41,39 @@ See [POSSE.md](./POSSE.md) for tag definitions and validation criteria.
 
 ## Installation
 
+POSSE is just a set of text files that should be added in your repository.
+
+**New repository:** create it from this template (**Use this template** on
+GitHub), then adapt `README.md`, `LICENSE`, and the tables in `POSSE.md`.
+
+**Existing repository:** copy `POSSE.md` to the root and add a POSSE section
+to your `README.md`. The files in `.github/` are optional: a pull request
+checklist, an automatic reminder, and instructions for Copilot.
+
+**With GitHub Copilot (optional):** install the skill for all your projects:
+
 ```bash
-# Replace with your install instructions
+git clone https://github.com/MuriloHMoreira/POSSE.git
+mkdir -p ~/.copilot/skills
+cp -r POSSE/.copilot/skills/posse-protocol ~/.copilot/skills/
 ```
+
+Then ask: *"Apply the POSSE protocol to this repository."*
 
 ## Usage
 
-```bash
-# Replace with your usage instructions
-```
+1. **Tag the origin.** Who wrote the file: `[AI]`, `[AI+]`, `[HU]`, or `[HU+]`?
+2. **Start at `R0`.** Every file is raw until a person reviews it.
+3. **Take possession.** Read it (`R1`), test it (`R2`), document and validate
+   it (`R3`).
+4. **Record it.** Update the tag in the README tree and in the file header:
+
+   ```python
+   # POSSE: [AI+.R2] | Reviewed: 2026-12-29
+   ```
+
+Only the person who did the review can raise a level. _An AI tool never can._
+See [POSSE.md](./POSSE.md) for the full criteria.
 
 ## License
 
