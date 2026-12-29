@@ -1,6 +1,10 @@
-# Authorship & Code Provenance
+# POSSE: Code Provenance & Ownership
 
-This file documents the origin and validation status of code in this repository. It is part of the **[AUTHORSHIP protocol](https://github.com/MuriloHMoreira/generative_based_repo_template/tree/main)** — a lightweight framework for transparent disclosure of AI-assisted development and human review coverage.
+This repository follows the **[POSSE protocol](https://github.com/MuriloHMoreira/POSSE)** (*Provenance and Ownership of Software with Synthetic Elements*). In Portuguese, "tomar posse" means "to take possession": code _becomes yours_ when you understand it, test it, and answer for it. The name is inspired by Dr. André Guelli's catchphrase, **"Toma posse!"** ("Take possession!").
+
+Taking possession does not erase provenance: the origin tag stays, and only the validation level changes.
+
+This file documents the origin and validation status of code in this repository. The protocol is a lightweight framework for transparent disclosure of AI-assisted development and human review coverage.
 
 **Protocol version:** 1.1
 
@@ -46,7 +50,7 @@ Folders are tagged with the **lowest validation level found among their files**.
 
 ---
 
-## Authorship Philosophy
+## Philosophy
 
 This repository uses AI assistance as part of its development workflow.
 The authors' position on this:
@@ -124,15 +128,15 @@ Files in this repository that configure, instruct, or log AI tool behavior.
 You can add the status tag as a comment at the top of each file to make it visible without opening the directory tree:
 
 ```python
-# AUTHORSHIP: [AI+.R2] | Reviewed: 2025-01-10
+# POSSE: [AI+.R2] | Reviewed: 2025-01-10
 ```
 
 ```javascript
-// AUTHORSHIP: [AI.R0]
+// POSSE: [AI.R0]
 ```
 
 ```latex
-% AUTHORSHIP: [HU.R3] | Reviewed: 2025-01-08
+% POSSE: [HU.R3] | Reviewed: 2025-01-08
 ```
 
 ---
@@ -143,7 +147,7 @@ This protocol was designed with students in mind — particularly those learning
 
 Prohibiting AI use is not a realistic or effective pedagogical strategy. Students will use these tools regardless, and prohibition only incentivizes hiding that use — which is far more damaging than the use itself.
 
-The AUTHORSHIP protocol reframes the question: instead of *"did you use AI?"*, the relevant questions become *"do you understand what this code does?"* and *"can you take responsibility for it?"*. Transparency tries to replace the incentive to hide AI use.
+The POSSE protocol reframes the question: instead of *"did you use AI?"*, the relevant questions become *"do you understand what this code does?"* and *"can you take responsibility for it?"*. Transparency tries to replace the incentive to hide AI use.
 
 The validation levels map naturally onto a learning progression:
 
@@ -165,11 +169,11 @@ Instructors and supervisors can use the directory tree and tag history (via git 
 Because tags are updated in commits, `git log` gives you a timeline of how each file's review status changed over time:
 
 ```bash
-# See all commits that touched authorship tags in the README tree
-git log -p --follow README.md | grep -A1 -B1 "AUTHORSHIP\|\.R0\|\.R1\|\.R2\|\.R3"
+# See all commits that touched POSSE tags in the README tree
+git log -p --follow README.md | grep -A1 -B1 "POSSE\|\.R0\|\.R1\|\.R2\|\.R3"
 
 # See the inline tag history of a specific file
-git log -p --follow -- src/your_file.py | grep "AUTHORSHIP:"
+git log -p --follow -- src/your_file.py | grep "POSSE:"
 ```
 
 ---
@@ -184,5 +188,5 @@ This protocol can be used in multi-contributor projects:
 
 ---
 
-*AUTHORSHIP protocol — feel free to adapt and use in your own repositories.*
+*POSSE protocol — feel free to adapt and use in your own repositories.*
 *Inspired by provenance practices in data science and academic authorship disclosure.*

@@ -1,9 +1,9 @@
 # Copilot Instructions
 
-This repository uses the **AUTHORSHIP protocol** for transparent disclosure of
+This repository uses the **POSSE protocol** for transparent disclosure of
 AI-assisted development. When helping with this project, follow these guidelines:
 
-## Authorship tagging
+## POSSE tagging
 
 - When generating new files, note that they should be tagged `[AI.R0]` in the
   `README.md` directory tree and in the file header (as an inline comment).
@@ -16,25 +16,25 @@ AI-assisted development. When helping with this project, follow these guidelines
 
 ## Inline comment format
 
-When adding authorship headers to files, use the appropriate comment style:
+When adding POSSE headers to files, use the appropriate comment style:
 
 ```python
-# AUTHORSHIP: [AI.R0]
+# POSSE: [AI.R0]
 ```
 
 ```javascript
-// AUTHORSHIP: [AI.R0]
+// POSSE: [AI.R0]
 ```
 
 ```bash
-# AUTHORSHIP: [AI.R0]
+# POSSE: [AI.R0]
 ```
 
 ## When scaffolding new files
 
 1. Default every new file to `[AI.R0]`
 2. Add the file to the `README.md` directory tree with its tag
-3. Remind the user to update `AUTHORSHIP.md` if any new AI tools or artifacts
+3. Remind the user to update `POSSE.md` if any new AI tools or artifacts
    were introduced
 
 ## Tag reference

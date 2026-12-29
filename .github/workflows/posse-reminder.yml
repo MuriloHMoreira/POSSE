@@ -1,11 +1,11 @@
-name: Authorship reminder
+name: POSSE reminder
 
 on:
   pull_request:
     types: [opened, synchronize]
 
 jobs:
-  check-authorship:
+  check-posse:
     runs-on: ubuntu-latest
     permissions:
       pull-requests: write
@@ -15,7 +15,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Check if authorship files were updated
+      - name: Check if POSSE files were updated
         id: check
         run: |
           BASE=${{ github.event.pull_request.base.sha }}
@@ -23,13 +23,13 @@ jobs:
 
           CHANGED=$(git diff --name-only "$BASE" "$HEAD")
 
-          # Check if any source files changed (exclude docs and authorship files)
-          SOURCE_CHANGED=$(echo "$CHANGED" | grep -vE '^(AUTHORSHIP\.md|README\.md|CONTRIBUTING\.md|LICENSE|\.github/|\.copilot/)' || true)
+          # Check if any source files changed (exclude docs and POSSE files)
+          SOURCE_CHANGED=$(echo "$CHANGED" | grep -vE '^(POSSE\.md|README\.md|CONTRIBUTING\.md|LICENSE|\.github/|\.copilot/)' || true)
 
-          # Check if authorship tracking files were also updated
-          AUTHORSHIP_UPDATED=$(echo "$CHANGED" | grep -E '^(AUTHORSHIP\.md|README\.md)' || true)
+          # Check if POSSE tracking files were also updated
+          POSSE_UPDATED=$(echo "$CHANGED" | grep -E '^(POSSE\.md|README\.md)' || true)
 
-          if [ -n "$SOURCE_CHANGED" ] && [ -z "$AUTHORSHIP_UPDATED" ]; then
+          if [ -n "$SOURCE_CHANGED" ] && [ -z "$POSSE_UPDATED" ]; then
             echo "needs_reminder=true" >> "$GITHUB_OUTPUT"
             echo "changed_files<<EOF" >> "$GITHUB_OUTPUT"
             echo "$SOURCE_CHANGED" >> "$GITHUB_OUTPUT"
@@ -38,25 +38,25 @@ jobs:
             echo "needs_reminder=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Post authorship reminder
+      - name: Post POSSE reminder
         if: steps.check.outputs.needs_reminder == 'true'
         uses: actions/github-script@v7
         with:
           script: |
             const changedFiles = `${{ steps.check.outputs.changed_files }}`;
             const body = [
-              '## 🏷️ Authorship reminder',
+              '## 🏷️ POSSE reminder',
               '',
-              'This PR modifies source files but does not update `AUTHORSHIP.md` or `README.md`.',
+              'This PR modifies source files but does not update `POSSE.md` or `README.md`.',
               '',
-              'Please check whether the following files need their authorship tags updated:',
+              'Please check whether the following files need their POSSE tags updated:',
               '',
               '```',
               changedFiles.trim(),
               '```',
               '',
               'Not sure what tag to use? Default to `[AI.R0]` — honest staging beats a wrong label.',
-              'See [AUTHORSHIP.md](../blob/${{ github.event.pull_request.head.ref }}/AUTHORSHIP.md) for tag definitions.',
+              'See [POSSE.md](../blob/${{ github.event.pull_request.head.ref }}/POSSE.md) for tag definitions.',
               '',
               '_This is a reminder, not a blocker. You can dismiss it if tags are already up to date._',
             ].join('\n');

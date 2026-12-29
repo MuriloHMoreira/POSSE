@@ -1,9 +1,9 @@
 ---
-name: authorship-protocol
-description: Apply, update, or check the AUTHORSHIP protocol (AI-usage transparency framework) in a git repository. Use this whenever the user asks to "apply the authorship protocol", "add AI disclosure", "tag files with authorship status", "set up the AUTHORSHIP.md", or wants to document which files in a repo were AI-generated vs human-written/reviewed. Also use when the user wants to scaffold a new repo following their AUTHORSHIP template, update a directory tree with status tags in a README, or review/upgrade a file's validation level (R0/R1/R2/R3).
+name: posse-protocol
+description: Apply, update, or check the POSSE protocol (AI-usage transparency framework) in a git repository. Use this whenever the user asks to "apply the POSSE protocol", "apply the authorship protocol" (its former name), "add AI disclosure", "tag files with POSSE status", "set up the POSSE.md", or wants to document which files in a repo were AI-generated vs human-written/reviewed. Also use when the user wants to scaffold a new repo following their POSSE template, update a directory tree with status tags in a README, or review/upgrade a file's validation level (R0/R1/R2/R3).
 ---
 
-# AUTHORSHIP Protocol
+# POSSE Protocol
 
 A lightweight framework for transparent disclosure of AI-assisted development.
 Two independent axes describe each file: **origin** and **validation level**,
@@ -41,14 +41,14 @@ and clarify that only the user can promote validation levels.
 
 ### 1. Setting up a new repo
 
-If `AUTHORSHIP.md` doesn't exist yet, create it using the full template in
-`references/AUTHORSHIP_template.md`. Fill in the **AI Tools & Workflow** table
+If `POSSE.md` doesn't exist yet, create it using the full template in
+`references/POSSE_template.md`. Fill in the **AI Tools & Workflow** table
 and **AI Artifacts** table based on what's known about the repo (ask the user
 if unclear). Do not invent tool names or artifacts that don't exist.
 
 ### 2. Tagging the README directory tree
 
-Add or update an "## Authorship" section in `README.md` following the structure
+Add or update an "## POSSE protocol" section in `README.md` following the structure
 in `references/README_snippet.md`. Steps:
 1. List the actual file structure of the repo (don't invent files).
 2. Tag each file with `[ORIGIN.R0]` by default unless the user specifies a
@@ -57,8 +57,8 @@ in `references/README_snippet.md`. Steps:
 4. Set the badge color to match the worst-case tag anywhere in the tree:
    `R0`→lightgrey, `R1`→yellow, `R2`→blue, `R3`→brightgreen.
 5. Preserve all other existing README sections untouched — only add/replace
-   the Authorship section.
-6. Link to `AUTHORSHIP.md` at the end of the section.
+   the POSSE protocol section.
+6. Link to `POSSE.md` at the end of the section.
 
 ### 3. Upgrading a file's validation level
 
@@ -66,17 +66,17 @@ Only do this when the user explicitly confirms they reviewed/tested a file.
 Ask what was verified (especially for scientific/data-critical code — "tested"
 without context is a weak claim; see Validation Criteria in the template).
 Then update both the README tree tag and, if present, the inline comment tag
-in the file header (`# AUTHORSHIP: [AI+.R2] | Reviewed: YYYY-MM-DD`).
+in the file header (`# POSSE: [AI+.R2] | Reviewed: YYYY-MM-DD`).
 
 ### 4. Scaffolding a brand-new project from the template
 
 Use `references/README_template.md` as the starting README (badge, stub
-sections for Installation/Usage/License) and `references/AUTHORSHIP_template.md`
-for AUTHORSHIP.md. Default every file to `[AI.R0]` until reviewed.
+sections for Installation/Usage/License) and `references/POSSE_template.md`
+for POSSE.md. Default every file to `[AI.R0]` until reviewed.
 
 ## Reference files
 
-- `references/AUTHORSHIP_template.md` — full AUTHORSHIP.md template (tags, philosophy,
+- `references/POSSE_template.md` — full POSSE.md template (tags, philosophy,
   validation criteria, AI Tools & Workflow, AI Artifacts, educational-use note)
 - `references/README_snippet.md` — badge + directory tree snippet to paste into
   an existing README

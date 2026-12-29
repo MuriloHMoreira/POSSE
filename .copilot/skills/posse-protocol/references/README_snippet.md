@@ -1,6 +1,6 @@
-# AUTHORSHIP Protocol — README Snippets
+# POSSE Protocol — README Snippets
 
-Reference guide for adding authorship disclosure to your README.md.
+Reference guide for adding POSSE disclosure to your README.md.
 
 ---
 
@@ -27,7 +27,7 @@ Add one badge reflecting the repository's overall (worst-case) status.
 Color follows the validation level of the least-reviewed file in the repo.
 
 ```markdown
-![Authorship](https://img.shields.io/badge/authorship-AI%2B.R2-blue?style=flat-square)
+![POSSE](https://img.shields.io/badge/POSSE-AI%2B.R2-blue?style=flat-square)
 ```
 
 ### Color convention
@@ -42,10 +42,10 @@ Color follows the validation level of the least-reviewed file in the repo.
 ### Badge examples
 
 ```markdown
-![Authorship](https://img.shields.io/badge/authorship-AI.R0-lightgrey?style=flat-square)
-![Authorship](https://img.shields.io/badge/authorship-AI%2B.R1-yellow?style=flat-square)
-![Authorship](https://img.shields.io/badge/authorship-AI%2B.R2-blue?style=flat-square)
-![Authorship](https://img.shields.io/badge/authorship-HU.R3-brightgreen?style=flat-square)
+![POSSE](https://img.shields.io/badge/POSSE-AI.R0-lightgrey?style=flat-square)
+![POSSE](https://img.shields.io/badge/POSSE-AI%2B.R1-yellow?style=flat-square)
+![POSSE](https://img.shields.io/badge/POSSE-AI%2B.R2-blue?style=flat-square)
+![POSSE](https://img.shields.io/badge/POSSE-HU.R3-brightgreen?style=flat-square)
 ```
 
 > Note: `+` must be URL-encoded as `%2B` in the badge URL.
@@ -58,12 +58,12 @@ Color follows the validation level of the least-reviewed file in the repo.
 Paste this block into your README, replacing the tree and badge as needed:
 
 ```markdown
-## Authorship
+## POSSE protocol
 
-![Authorship](https://img.shields.io/badge/authorship-AI%2B.R2-blue?style=flat-square)
+![POSSE](https://img.shields.io/badge/POSSE-AI%2B.R2-blue?style=flat-square)
 
 This project uses AI assistance in its development. Code origin and review status
-are tracked per file using the [AUTHORSHIP protocol](./AUTHORSHIP.md).
+are tracked per file using the [POSSE protocol](./POSSE.md).
 
 Folder tags reflect the worst-case status of files inside them.
 
@@ -75,11 +75,11 @@ project/
 │   └── config.py      [HU.R3]   
 ├── tests/             [AI+.R1]  
 │   └── test_main.py   [AI+.R1]  
-├── AUTHORSHIP.md                 
+├── POSSE.md                      
 └── README.md                     
 ​```
 
-See [AUTHORSHIP.md](./AUTHORSHIP.md) for tag definitions and validation criteria.
+See [POSSE.md](./POSSE.md) for tag definitions and validation criteria.
 ```
 
 ---
@@ -87,6 +87,6 @@ See [AUTHORSHIP.md](./AUTHORSHIP.md) for tag definitions and validation criteria
 ## Tips
 
 - The tree is the primary disclosure surface in the README — keep it honest and up to date.
-- `AUTHORSHIP.md` is the reference document; the README section is the summary.
-- You do not need to tag `AUTHORSHIP.md`, `README.md`, config files, or build artifacts.
+- `POSSE.md` is the reference document; the README section is the summary.
+- You do not need to tag `POSSE.md`, `README.md`, config files, or build artifacts.
 - When a file gets reviewed, update both the tree in README and the inline comment in the file.
