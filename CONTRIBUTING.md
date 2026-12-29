@@ -1,10 +1,10 @@
 # Contributing
 
-Thank you for contributing! This project uses the **[AUTHORSHIP protocol](https://github.com/MuriloHMoreira/generative_based_repo_template/tree/main)** to track the origin and review status of every file. Please follow the steps below when adding or modifying code.
+Thank you for contributing! This project uses the **[POSSE protocol](https://github.com/MuriloHMoreira/POSSE)** to track the origin and review status of every file. Please follow the steps below when adding or modifying code.
 
 ---
 
-## Authorship tagging
+## POSSE tagging
 
 Every source file in this repository has an `[ORIGIN.LEVEL]` tag. When you contribute, you are responsible for keeping these tags honest.
 
@@ -37,13 +37,13 @@ Every source file in this repository has an `[ORIGIN.LEVEL]` tag. When you contr
 2. **Modified files** — update the file's tag if your changes affect its origin
    or validation status.
 3. **New AI tools or artifacts** — update the **AI Tools & Workflow** and
-   **AI Artifacts** tables in `AUTHORSHIP.md`.
+   **AI Artifacts** tables in `POSSE.md`.
 4. **Inline header** (optional but encouraged) — add a comment at the top of
    each file:
    ```python
-   # AUTHORSHIP: [AI.R0]
+   # POSSE: [AI.R0]
    ```
-5. **PR checklist** — the pull request template includes an authorship checklist; please complete it before requesting review.
+5. **PR checklist** — the pull request template includes a POSSE checklist; please complete it before requesting review.
 
 ---
 
@@ -53,14 +53,14 @@ Because tags are updated in commits, `git log` gives you a timeline of how each 
 
 ```bash
 # See all commits that touched a file's tag in the README tree
-git log -p --follow README.md | grep -A1 -B1 "AUTHORSHIP\|\.R0\|\.R1\|\.R2\|\.R3"
+git log -p --follow README.md | grep -A1 -B1 "POSSE\|\.R0\|\.R1\|\.R2\|\.R3"
 
 # See the full tag history of a specific source file's inline header
-git log -p --follow -- src/your_file.py | grep "AUTHORSHIP:"
+git log -p --follow -- src/your_file.py | grep "POSSE:"
 ```
 
 ---
 
 ## Questions?
 
-See [AUTHORSHIP.md](./AUTHORSHIP.md) for full tag definitions, validation criteria, and the philosophy behind this protocol.
+See [POSSE.md](./POSSE.md) for full tag definitions, validation criteria, and the philosophy behind this protocol.

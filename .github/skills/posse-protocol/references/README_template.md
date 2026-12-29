@@ -2,16 +2,16 @@
 
 > One-line description of what this project does.
 
-![Authorship](https://img.shields.io/badge/authorship-AI.R0-lightgrey?style=flat-square)
+![POSSE](https://img.shields.io/badge/POSSE-AI.R0-lightgrey?style=flat-square)
 
 Brief description of the project. Replace this with your own.
 
 ---
 
-## Authorship
+## POSSE protocol
 
 This project uses AI assistance in its development. Code origin and review status
-are tracked per file using the [AUTHORSHIP protocol](./AUTHORSHIP.md).
+are tracked per file using the [POSSE protocol](./POSSE.md).
 
 Folder tags reflect the lowest level status of files inside them.
 
@@ -19,19 +19,19 @@ Folder tags reflect the lowest level status of files inside them.
 project/                              
 ├── .github/                          
 │   ├── workflows/                    
-│   │   └── authorship-reminder.yml  
+│   │   └── posse-reminder.yml       
 │   ├── copilot-instructions.md      
 │   └── PULL_REQUEST_TEMPLATE.md     
 ├── src/              [AI.R0]         
 │   ├── cli.py        [AI.R0]  
 │   ├── utils.py      [HU.R3]  
 │   └── main.py       [AI.R2]         
-├── AUTHORSHIP.md                     
+├── POSSE.md                          
 ├── CONTRIBUTING.md                   
 └── README.md                         
 ```
 
-See [AUTHORSHIP.md](./AUTHORSHIP.md) for tag definitions and validation criteria.
+See [POSSE.md](./POSSE.md) for tag definitions and validation criteria.
 
 ---
 
@@ -49,7 +49,7 @@ See [AUTHORSHIP.md](./AUTHORSHIP.md) for tag definitions and validation criteria
 
 ## License
 
-The [AUTHORSHIP protocol](./AUTHORSHIP.md) is released under
+The [POSSE protocol](./POSSE.md) is released under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) —
 free to use and adapt with attribution.
 
@@ -59,5 +59,5 @@ The code in this repository is released under the [MIT License](./LICENSE).
 
 > **Note for repos created from this template:** the MIT license in `LICENSE`
 > covers this template. Replace it with your project's own license (or update
-> the copyright holder and year). If you keep the AUTHORSHIP protocol, keep the
+> the copyright holder and year). If you keep the POSSE protocol, keep the
 > CC BY 4.0 notice above. It is required attribution for that document.
